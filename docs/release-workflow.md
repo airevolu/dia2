@@ -1,17 +1,23 @@
 # 闭源软件发布规范
 
+[English](release-workflow.en-US.md) | 中文
+
 这个仓库用于发布多个闭源软件的说明文档和二进制包。源码应保存在私有仓库，公开分发仓库只放文档和 GitHub Release 资产。
 
 ## 仓库结构
 
 ```text
 README.md
+README.en-US.md
 products/
   product-slug/
     README.md
+    README.en-US.md
 docs/
   release-workflow.md
+  release-workflow.en-US.md
 SECURITY.md
+SECURITY.en-US.md
 ```
 
 每个软件使用独立的 `product-slug`，例如：
@@ -58,7 +64,7 @@ ProductName-android.apk
 3. 生成 `SHA256SUMS.txt`。
 4. 在本分发仓库创建产品专属 tag。
 5. 上传 release assets。
-6. 更新产品 README 中的当前版本、已知问题和下载入口。
+6. 更新产品中英文 README 中的当前版本、已知问题和下载入口。
 
 ## 稳定性要求
 
@@ -73,4 +79,3 @@ ProductName-android.apk
 ## 闭源说明
 
 闭源发布只能提高普通用户直接复制源码的难度，不能保证无法逆向。更高保护级别应在私有源码仓库中通过商业混淆、Native AOT、代码签名、授权校验等方案单独设计和验证。
-

@@ -1,5 +1,7 @@
 # airevolu software releases
 
+[English](README.en-US.md) | 中文
+
 这里是 airevolu 的闭源软件分发仓库。仓库只保存产品说明、使用说明和发布信息；软件源码不在这里公开。
 
 安装包请从 GitHub Releases 下载。GitHub 页面自动显示的 `Source code.zip` 只包含这个分发仓库里的文档，不是软件源码。
@@ -29,4 +31,3 @@
 ## 问题反馈
 
 如果下载失败、软件无法打开、扫码页面打不开、上传失败或被安全软件拦截，请在 Issues 中反馈，并附上软件版本、Windows 版本、错误截图或复现步骤。
-

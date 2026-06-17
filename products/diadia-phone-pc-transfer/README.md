@@ -1,5 +1,7 @@
 # diadia Phone PC Transfer 使用说明
 
+[English](README.en-US.md) | 中文
+
 diadia Phone PC Transfer 是一个 Windows 桌面工具，用于在手机和电脑之间通过同一局域网传文件。
 
 ## 下载
@@ -57,4 +59,3 @@ diadia Phone PC Transfer 是一个 Windows 桌面工具，用于在手机和电�
 - `v2026.06.17.14`：稳定版少文件发布，暂停混淆，修复手机上传误报失败。
 - `v2026.06.17.13`：不建议使用，手机上传可能误报 `SAVE_FAILED`。
 - `v2026.06.17.12`：不建议使用，扫码页面可能打不开。
-
