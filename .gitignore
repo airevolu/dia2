@@ -1,0 +1,12 @@
+*.zip
+*.7z
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.ipa
+*.apk
+*.aab
+release-assets/
+downloads/
+
